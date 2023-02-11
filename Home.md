@@ -1,5 +1,15 @@
 # Welcome to the lordofthewings wiki!
 This is the Wiki for the CMPUT 301 Project made by Team 32 during the Winter 2023 Semester at the University of Alberta
+## Team Members
+|      **Name**      	| **CCID** 	|
+|:------------------:	|:--------:	|
+|      Krish Lal     	|   lal1   	|
+|     Manan Jain     	|  mjain2  	|
+|    Mansoor Anis    	|   manis  	|
+| Kaustubh Mukherjee 	| kmukherj 	|
+|     Rachel Lai     	| jianghui 	|
+|     Moeid Khan     	|   moeid  	|
+
 ## Project Milestones
 * Part 1
     * [Team Members](https://github.com/CMPUT301W23T32/lordofthewings/blob/develop/doc/team.txt)
