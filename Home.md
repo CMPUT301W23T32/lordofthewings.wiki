@@ -14,6 +14,6 @@ This is the Wiki for the CMPUT 301 Project made by Team 32 during the Winter 202
 * Part 1
     * [Team Members](https://github.com/CMPUT301W23T32/lordofthewings/blob/develop/doc/team.txt)
 * Part 2
-    * [Object-Oriented Analysis]
+    * [Object-Oriented Analysis](https://github.com/CMPUT301W23T32/lordofthewings/wiki/CRC-Cards)
     * [Product Backlog](https://github.com/CMPUT301W23T32/lordofthewings/issues)
     * [User Interface Mockups and Storyboard Sequences]
