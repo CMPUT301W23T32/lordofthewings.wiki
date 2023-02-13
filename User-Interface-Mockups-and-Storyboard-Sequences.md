@@ -17,8 +17,7 @@ https://github.com/CMPUT301W23T32/lordofthewings/blob/develop/doc/UI/Storyboard.
 ### Citation for Design:
 #### All icons sourced through [icons8](https://icons8.com/).
 #### All images sourced through [Google Images](https://www.google.ca/imghp?hl=en&ogbl).
-#### Figma Community: 
-#### Links:
+#### Figma Community Links:
 - [Interactive Checkbox](https://www.figma.com/community/file/994342760068858864) 
 - [Instagram Login Redesign](https://www.figma.com/community/file/1041476413519884551)
 - [& / Search Bar & Search](https://www.figma.com/community/file/1009457657547733168)
