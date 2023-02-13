@@ -1,10 +1,24 @@
 # Project Part 2 Storyboard and UI Mockup
 > **_NOTE:_**  Images are lossless so it might take a second to render.
-#### Utilized Figma (https://www.figma.com/) to make the mockups
+
 ## User Interface Mockups
-<img width="9312" alt="UI-Mockup" src="https://user-images.githubusercontent.com/91144394/218288545-905d021d-dce7-42f7-8d49-a36ad7764cbb.png">
+<img width="9872" alt="UI Mockup" src="https://user-images.githubusercontent.com/65315430/218589135-9f4dfd21-ef25-47de-8bbc-5271428cd7c3.png">
+
 
 ## Storyboard
-
 https://github.com/CMPUT301W23T32/lordofthewings/blob/develop/doc/UI/Storyboard.png
-<img width="8023" alt="Storyboard" src="https://user-images.githubusercontent.com/91144394/218288560-199c38f2-e44d-440b-a629-5fa311ff6be8.png">
+<img width="7936" alt="Storyboard" src="https://user-images.githubusercontent.com/65315430/218589242-0e65c75f-6216-4be1-bfbb-257a3e56207e.png">
+
+### Citation for Software used:
+#### Utilized Figma (https://www.figma.com/) to make the mockups
+
+### Citation for design:
+#### All icons sourced through icons8 (https://icons8.com/)
+#### Figma Community: 
+#### Links:
+- [Interactive Checkbox](https://www.figma.com/community/file/994342760068858864) 
+- [Instagram Login Redesign](https://www.figma.com/community/file/1041476413519884551)
+- [& / Search Bar & Search](https://www.figma.com/community/file/1009457657547733168)
+- [Android Keyboard Kit](https://www.figma.com/community/file/894161188460766486)
+
+
