@@ -4,6 +4,7 @@
 > **_NOTE 2:_**  Please open the images in a new tab if unable to zoom in.
 
 ## User Interface Mockups
+https://github.com/CMPUT301W23T32/lordofthewings/blob/develop/doc/UI/UI%20Mockup.png
 <img width="9872" alt="UI Mockup" src="https://user-images.githubusercontent.com/65315430/218589135-9f4dfd21-ef25-47de-8bbc-5271428cd7c3.png">
 
 ## Storyboard
