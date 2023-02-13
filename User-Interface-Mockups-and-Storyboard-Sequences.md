@@ -11,12 +11,12 @@ https://github.com/CMPUT301W23T32/lordofthewings/blob/develop/doc/UI/UI%20Mockup
 https://github.com/CMPUT301W23T32/lordofthewings/blob/develop/doc/UI/Storyboard.png
 <img width="7936" alt="Storyboard" src="https://user-images.githubusercontent.com/65315430/218589242-0e65c75f-6216-4be1-bfbb-257a3e56207e.png">
 
-### Citation for Software used:
-#### Utilized [Figma](https://www.figma.com/) to make the mockups
+### Citation for Software Used:
+#### Utilized [Figma](https://www.figma.com/) to create the mockups.
 
-### Citation for design:
-#### All icons sourced through [icons8](https://icons8.com/)
-#### All images sourced through [Google Images](https://www.google.ca/imghp?hl=en&ogbl) 
+### Citation for Design:
+#### All icons sourced through [icons8](https://icons8.com/).
+#### All images sourced through [Google Images](https://www.google.ca/imghp?hl=en&ogbl).
 #### Figma Community: 
 #### Links:
 - [Interactive Checkbox](https://www.figma.com/community/file/994342760068858864) 
