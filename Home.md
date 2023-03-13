@@ -18,6 +18,6 @@ This is the Wiki for the CMPUT 301 Project made by Team 32 during the Winter 202
     * [Product Backlog](https://github.com/CMPUT301W23T32/lordofthewings/issues)
     * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T32/lordofthewings/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * Part 3
-    * [UML Diagram](https://github.com/)
+    * [UML Diagram](https://github.com/CMPUT301W23T32/lordofthewings/wiki/UML-Diagram)
     * [Updated User Story Board](https://github.com/)
     * [Updated Interface Mockups](https://github.com/)
