@@ -22,3 +22,4 @@ This is the Wiki for the CMPUT 301 Project made by Team 32 during the Winter 202
     * [Updated Storyboard Sequences](https://github.com/CMPUT301W23T32/lordofthewings/wiki/Updated-UserStory-Board)
     * [Updated User Interface Mockups](https://github.com/CMPUT301W23T32/lordofthewings/wiki/Updated-UI-Mockup)
     * [Meeting Notes](https://github.com/CMPUT301W23T32/lordofthewings/wiki/Meeting-Notes)
+* Part 4
