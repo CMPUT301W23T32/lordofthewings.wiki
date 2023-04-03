@@ -31,4 +31,4 @@ This is the Wiki for the CMPUT 301 Project made by Team 32 during the Winter 202
 
 ## Installation Guide
 - ```git clone git@github.com:CMPUT301W23T32/lordofthewings.git```
-- In local.properties add ```MAPS_API_KEY = "<Insert your Google API key here>"```
+- In your ```local.properties``` file add ```MAPS_API_KEY = "<Insert your Google API key here>"```
