@@ -11,10 +11,6 @@ This is the Wiki for the CMPUT 301 Project made by Team 32 during the Winter 202
 |     Moeid Khan     	|   moeid  	|
 
 
-## Installation Guide
-- ```git clone git@github.com:CMPUT301W23T32/lordofthewings.git```
-- In local.properties add ```MAPS_API_KEY = "<Insert your Google API key here>"```
-
 ## Project Milestones
 * Part 1
     * [Team Members](https://github.com/CMPUT301W23T32/lordofthewings/blob/develop/doc/team.txt)
@@ -32,3 +28,7 @@ This is the Wiki for the CMPUT 301 Project made by Team 32 during the Winter 202
     * [Final Storyboard Sequences](https://github.com/CMPUT301W23T32/lordofthewings/wiki/Final-Storyboard-Sequences)
     * [Final User Interface Mockups](https://github.com/CMPUT301W23T32/lordofthewings/wiki/Final-User-Interface-Mockups)
     * [Meeting Notes](https://github.com/CMPUT301W23T32/lordofthewings/wiki/Meeting-Notes)
+
+## Installation Guide
+- ```git clone git@github.com:CMPUT301W23T32/lordofthewings.git```
+- In local.properties add ```MAPS_API_KEY = "<Insert your Google API key here>"```
