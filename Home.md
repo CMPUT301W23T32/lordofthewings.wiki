@@ -26,3 +26,4 @@ This is the Wiki for the CMPUT 301 Project made by Team 32 during the Winter 202
     * [Final UML Diagram](https://github.com/CMPUT301W23T32/lordofthewings/wiki/Final-UML-Diagram)
     * [Final Storyboard Sequences](https://github.com/CMPUT301W23T32/lordofthewings/wiki/Final-Storyboard-Sequences)
     * [Final User Interface Mockups](https://github.com/CMPUT301W23T32/lordofthewings/wiki/Final-User-Interface-Mockups)
+    * [Meeting Notes](https://github.com/CMPUT301W23T32/lordofthewings/wiki/Meeting-Notes)
